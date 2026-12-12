@@ -5,3 +5,5 @@
 !/plugin-source/
 !/plugin-source/**
 !/Bosses\ Get\ Legendaries.manifest.json
+!/.github/
+!/.github/**
